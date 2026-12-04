@@ -1,0 +1,29 @@
+# Author Claude/bentzn
+
+# Maven
+target/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Java
+*.class
+hs_err_pid*.log
+replay_pid*.log
+
+# Logs
+*.log
+
+# The server commits second opinions here: nothing below it is ignored
+!second_opinions/**

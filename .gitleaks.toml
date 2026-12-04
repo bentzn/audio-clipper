@@ -1,0 +1,14 @@
+[extend]
+useDefault = true
+
+# Author Claude/bentzn
+# The server's second-opinion metadata: maps of file paths to SHA-256 hashes,
+# one of them keyed "response/api_call.json", which generic-api-key takes for
+# a key. Only these two server-written files directly in a second opinion's
+# directory (named by its UTC time) at the top of this workspace are allowed,
+# with the path as gitleaks reports it on the server or relative to the
+# workspace. Everything else, below second_opinions too, is scanned with
+# gitleaks' own rules.
+[[allowlists]]
+description = "Superuser++ second-opinion metadata (file hashes)"
+paths = ['''^(/home/superuserpp/motherspaces/utility_guis/audio-clipper/audio-clipper/)?second_opinions/[0-9]{8}T[0-9]{6}Z/(opinion|approval)\.json$''']
